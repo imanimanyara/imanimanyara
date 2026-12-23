@@ -16,9 +16,8 @@ building, scaffolding, and shipping your own Laravel packages:
 [`enumerator`](https://github.com/laranail/enumerator).
 
 Builds developer tooling at [@simtabi](https://github.com/simtabi):
-[`probaci`](https://github.com/simtabi/probaci) runs your CI checks locally
-before you push, [`osaat`](https://github.com/simtabi/osaat) audits what's
-installed on a machine, and
+[`osaat`](https://github.com/simtabi/osaat) audits what's installed on a
+machine, and
 [`release-kit`](https://github.com/simtabi/release-kit) publishes to every
 registry from one config.
 
